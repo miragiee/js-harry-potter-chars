@@ -89,7 +89,8 @@ const CHARS = [
         "alive": "no",
         "image": "https://i.pinimg.com/736x/0a/df/e9/0adfe9bab3a9ea111405805f6cffd4ca.jpg"
     }
-]
+];
+
 const NAME_INPUT = document.querySelector('#name');
 const HOUSE_SELECTOR = document.querySelector('#house');
 const CARD_BOX = document.querySelector('.cards');
@@ -105,35 +106,36 @@ function printCharacters(characters) {
     characters.forEach(character => {
         CARD_BOX.innerHTML += `
             <div class="card">
-                    <img src="${character.image}" alt="">
-                    <div class="text-data">
-                        <h2>${character.name}</h2>
-                        <div class="actor">Actor: ${character.actor}</div>
-                        <div class="gender">Gender: ${character.gender}</div>
-                        <div class="house">House: ${character.house}</div>
-                        <div class="wand-core">Wand core: ${character.wand_core}</div>
-                        <div class="is-alive">Alive: ${character.alive} </div>
-                    </div>
+                <img src="${character.image}" alt="${character.name}">
+                <div class="text-data">
+                    <h2>${character.name}</h2>
+                    <div class="actor">Actor: ${character.actor}</div>
+                    <div class="gender">Gender: ${character.gender}</div>
+                    <div class="house">House: ${character.house}</div>
+                    <div class="wand-core">Wand core: ${character.wand_core}</div>
+                    <div class="is-alive">Alive: ${character.alive}</div>
                 </div>
-        `
+            </div>
+        `;
     });
-
 }
 
 function searchChars() {
     const inputValue = NAME_INPUT.value.trim().toLowerCase();
     const selectorValue = HOUSE_SELECTOR.value.trim().toLowerCase();
 
-    let searchResult = [];
+    const searchResult = CHARS.filter((item) => {
+        const matchesNameOrActor =
+            inputValue === '' ||
+            item.name.toLowerCase().includes(inputValue) ||
+            (item.actor && item.actor.toLowerCase().includes(inputValue));
 
-    CHARS.forEach((item) => {
-        const matchesName = inputValue === '' || item.name.toLowerCase().includes(inputValue);
+        const matchesHouse =
+            selectorValue === '' ||
+            selectorValue === 'all' ||
+            item.house.toLowerCase() === selectorValue;
 
-        const matchesHouse = selectorValue === '' || selectorValue === 'all' || item.house.toLowerCase() === selectorValue;
-
-        if (matchesName && matchesHouse) {
-            searchResult.push(item);
-        }
+        return matchesNameOrActor && matchesHouse;
     });
 
     printCharacters(searchResult);
