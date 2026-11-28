@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Harry Potter",
+    "actor": "Daniel Radcliffe",
+    "gender": "male",
+    "house": "Gryffindor",
+    "wand_core": "phoenix feather",
+    "alive": true,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Hermione Granger",
+    "actor": "Emma Watson",
+    "gender": "female",
+    "house": "Gryffindor",
+    "wand_core": "dragon heartstring",
+    "alive": true,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Ron Weasley",
+    "actor": "Rupert Grint",
+    "gender": "male",
+    "house": "Gryffindor",
+    "wand_core": "unicorn tail-hair",
+    "alive": true,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Draco Malfoy",
+    "actor": "Tom Felton",
+    "gender": "male",
+    "house": "Slytherin",
+    "wand_core": "unicorn tail-hair",
+    "alive": true,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Severus Snape",
+    "actor": "Alan Rickman",
+    "gender": "male",
+    "house": "Slytherin",
+    "wand_core": null,
+    "alive": false,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Albus Dumbledore",
+    "actor": "Richard Harris / Michael Gambon",
+    "gender": "male",
+    "house": "Gryffindor",
+    "wand_core": "thestral tail-hair",
+    "alive": false,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Luna Lovegood",
+    "actor": "Evanna Lynch",
+    "gender": "female",
+    "house": "Ravenclaw",
+    "wand_core": null,
+    "alive": true,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Cedric Diggory",
+    "actor": "Robert Pattinson",
+    "gender": "male",
+    "house": "Hufflepuff",
+    "wand_core": "unicorn hair",
+    "alive": false,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Minerva McGonagall",
+    "actor": "Maggie Smith",
+    "gender": "female",
+    "house": "Gryffindor",
+    "wand_core": "dragon heartstring",
+    "alive": true,
+    "image": "https://example.com"
+  },
+  {
+    "name": "Bellatrix Lestrange",
+    "actor": "Helena Bonham Carter",
+    "gender": "female",
+    "house": "Slytherin",
+    "wand_core": "dragon heartstring",
+    "alive": false,
+    "image": "https://example.com"
+  }
+]
